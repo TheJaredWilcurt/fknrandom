@@ -20,7 +20,7 @@
     <div class="menu-item-settings-bg"></div>
     <div class="menu-item-half-circle"></div>
     <div class="menu-item-full-circle"></div>
-    <div class="menu-item-label"><slot></slot></div>
+    <div class="menu-item-label"><slot /></div>
     <div class="menu-item-switch-curtains">
       <span class="on">ON</span>
       <span class="off">OFF</span>

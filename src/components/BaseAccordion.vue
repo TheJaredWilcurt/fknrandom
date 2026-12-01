@@ -1,7 +1,7 @@
 <template>
   <div :style="accordionContainer">
     <div :style="accordionInner">
-      <slot></slot>
+      <slot />
     </div>
   </div>
 </template>

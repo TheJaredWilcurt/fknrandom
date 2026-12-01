@@ -8,24 +8,27 @@
     "start": "vite",
     "build": "vite build",
     "lint": "eslint *.js src",
-    "preview": "npm run build && vite preview --port 4173"
+    "fix": "npm run lint -- --fix",
+    "preview": "npm run build && vite preview --port 4173",
+    "outdated": "npx --yes -- check-outdated --columns package,current,wanted,latest --types major,minor,patch",
+    "proto": "proto pin node latest --resolve --tool-native && proto pin npm latest --resolve --tool-native && git status"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",
     "normalize.css": "^8.0.1",
-    "vue": "^3.5.43",
+    "vue": "^3.5.46",
     "vue-options-api-constants-plugin": "^1.0.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
-    "@vitejs/plugin-vue": "^6.0.9",
-    "eslint": "^10.11.0",
-    "eslint-config-tjw-base": "^5.0.0",
-    "eslint-config-tjw-vue": "^4.0.1",
-    "eslint-plugin-vue": "^10.11.1",
-    "globals": "^17.12.0",
-    "vite": "^8.3.1",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "eslint": "^10.16.0",
+    "eslint-config-tjw-base": "^6.0.0",
+    "eslint-config-tjw-vue": "^4.0.2",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.14.0",
+    "vite": "^8.4.0",
     "vite-plugin-vue-devtools": "^8.2.1"
   },
   "repository": {
@@ -41,11 +44,11 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.10.0"
+      "version": "26.13.1"
     },
     "packageManager": {
       "name": "npm",
-      "version": "12.2.0"
+      "version": "12.2.3"
     }
   }
 }

@@ -21,7 +21,7 @@
     <div class="menu-item-settings-bg"></div>
     <div class="menu-item-half-circle"></div>
     <div class="menu-item-full-circle"></div>
-    <div class="menu-item-label"><slot></slot></div>
+    <div class="menu-item-label"><slot /></div>
     <div class="menu-item-switch-curtains menu-items-switch-curtains">
       <span
         v-for="(option, index) in options"
