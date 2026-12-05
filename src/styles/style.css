@@ -246,6 +246,7 @@ h2 {
     height: 20px;
     background: #FFF;
     border: 0px;
+    border-radius: 0px;
     cursor: pointer;
 }
 .slider input::-moz-range-thumb {
