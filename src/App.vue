@@ -199,6 +199,7 @@
         </span>
         <button
           class="clear-score"
+          :disabled="randomness !== IRONGOLF"
           :title="'Delete Personal Best Score (' + personalBest + ')'"
           @click="showConfirmation"
         >
